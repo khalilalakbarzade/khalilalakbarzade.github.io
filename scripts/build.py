@@ -23,6 +23,7 @@ import shutil
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://khalilalakbarzade.github.io"
+GOOGLE_VERIFICATION = "FEbZzHh8YhZ8UCIfSkeffmV2mKZ8TBPeVruwciy36L8"  # Search Console ownership (home page)
 ASSET_V = "8"  # bump when CSS/JS change so browsers fetch the new files
 
 FONTS = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
@@ -134,7 +135,7 @@ def md(src):
 
 # ---------- page shell ----------
 def page(path, *, page_type, title, desc, canonical, body, jsonld=None, og_type="website", image=None,
-         robots=None, extra_body_attr=""):
+         robots=None, extra_body_attr="", verify=False):
     ld = "".join(
         f'\n  <script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (jsonld or [])
     )
@@ -144,7 +145,7 @@ def page(path, *, page_type, title, desc, canonical, body, jsonld=None, og_type=
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{esc(title)}</title>
-  <meta name="description" content="{esc(desc)}" />{f'{chr(10)}  <meta name="robots" content="{robots}" />' if robots else ''}
+  <meta name="description" content="{esc(desc)}" />{f'{chr(10)}  <meta name="google-site-verification" content="{GOOGLE_VERIFICATION}" />' if verify else ''}{f'{chr(10)}  <meta name="robots" content="{robots}" />' if robots else ''}
   <link rel="canonical" href="{esc(canonical)}" />
   <meta property="og:site_name" content="Khalil Alakbarzade" />
   <meta property="og:title" content="{esc(title)}" />
@@ -274,7 +275,7 @@ def build(d):
     website = {"@context": "https://schema.org", "@type": "WebSite", "name": name, "url": SITE + "/",
                "author": {"@id": SITE + "/#person"}}
     page("index.html", page_type="home", title=f"{name} | {role}", desc=home_desc, canonical=SITE + "/",
-         body="\n".join(b), jsonld=[person, website], og_type="profile", image=abs_url(prof.get("photo")))
+         body="\n".join(b), jsonld=[person, website], og_type="profile", image=abs_url(prof.get("photo")), verify=True)
 
     # ---------- projects ----------
     projects = d.get("projects", [])
