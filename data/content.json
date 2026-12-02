@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "name": { "en": "Khalil Alakbarzade", "az": "Xəlil Ələkbərzadə" },
+    "role": { "en": "Data Scientist", "az": "Data Scientist" },
+    "tagline": { "en": "Data Science MSc · Industrial Engineering background · Analytics & ML", "az": "Data Science magistri · Sənaye Mühəndisliyi bazası · Analitika və ML" },
+    "heroIntro": {
+      "en": "I turn complex, real-world data into clear insights and practical decisions — with a focus on supply chains, telecom and advanced analytics.",
+      "az": "Mürəkkəb, real dataları aydın nəticələrə və praktik qərarlara çevirirəm — təchizat zənciri, telekommunikasiya və qabaqcıl analitika fokusunda."
+    },
+    "about": {
+      "en": "I am an MSc Data Science student at the University of Sheffield with a strong foundation in Industrial Engineering, specialising in data analysis, machine learning and data visualisation.\n\nI thrive on tackling complex problems with real-world data — missing values, messy structures and hard questions included. My goal is to build reliable, ethical and interpretable data solutions that bridge technical modelling and real business value.",
+      "az": "Sheffield Universitetində Data Science magistr tələbəsiyəm; Sənaye Mühəndisliyi bazam var və data analizi, maşın öyrənməsi və vizuallaşdırma üzrə ixtisaslaşıram.\n\nReal datalarla — çatışmayan dəyərlər, qarışıq strukturlar və çətin suallar daxil — mürəkkəb problemləri həll etməyi sevirəm. Məqsədim texniki modelləşdirməni real biznes dəyəri ilə birləşdirən etibarlı, etik və izah edilə bilən data həlləri qurmaqdır."
+    },
+    "status": { "en": "Open to data science roles & collaborations", "az": "Data science rolları və əməkdaşlıqlara açığam" },
+    "available": true,
+    "location": { "en": "Sheffield, UK", "az": "Sheffild, Böyük Britaniya" },
+    "email": "alakbarzadekhalil@gmail.com",
+    "photo": "/assets/profile.jpg",
+    "cv": "/Khalil_Alakbarzade_CV.pdf",
+    "socials": [
+      { "label": "GitHub", "url": "https://github.com/KhalilAlak" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/khalilalakbarzade" }
+    ]
+  },
+  "skills": [
+    {
+      "group": { "en": "Data & Analytics", "az": "Data və Analitika" },
+      "items": {
+        "en": ["Data cleaning & wrangling", "Exploratory data analysis (EDA)", "Statistical modelling", "Time-series forecasting", "Data visualisation & storytelling"],
+        "az": ["Data təmizləmə və transformasiya", "Kəşfiyyat xarakterli data analizi (EDA)", "Statistik modelləşdirmə", "Zaman sıralarının proqnozlaşdırılması", "Data vizuallaşdırma və hekayə"]
+      }
+    },
+    {
+      "group": { "en": "Tools & Programming", "az": "Alətlər və Proqramlaşdırma" },
+      "items": {
+        "en": ["Python (pandas, NumPy, scikit-learn)", "R (tidyverse, ggplot2)", "SQL", "SPSS", "Tableau · Power BI · Excel", "Git / GitHub"],
+        "az": []
+      }
+    }
+  ],
+  "marquee": ["Python", "R", "SQL", "Machine Learning", "Forecasting", "Tableau", "Power BI", "SPSS", "ggplot2", "scikit-learn", "EDA", "Data Storytelling"],
+  "languages": [
+    { "name": { "en": "Azerbaijani", "az": "Azərbaycan dili" }, "level": { "en": "Native", "az": "Ana dili" }, "pct": 100 },
+    { "name": { "en": "English", "az": "İngilis dili" }, "level": { "en": "Fluent", "az": "Səlis" }, "pct": 90 },
+    { "name": { "en": "Turkish", "az": "Türk dili" }, "level": { "en": "Fluent", "az": "Səlis" }, "pct": 90 },
+    { "name": { "en": "Russian", "az": "Rus dili" }, "level": { "en": "Intermediate", "az": "Orta" }, "pct": 55 }
+  ],
+  "interests": {
+    "en": ["Advanced business analytics & strategy", "Supply chain optimisation", "Industrial & manufacturing analytics", "Social survey data & public attitudes"],
+    "az": ["Qabaqcıl biznes analitikası və strategiya", "Təchizat zəncirinin optimallaşdırılması", "Sənaye və istehsal analitikası", "Sosial sorğu dataları və ictimai rəylər"]
+  },
+  "experience": [],
+  "education": [
+    {
+      "degree": { "en": "MSc Data Science", "az": "MSc Data Science" },
+      "school": { "en": "University of Sheffield, UK", "az": "Sheffild Universiteti, Böyük Britaniya" },
+      "start": "2025-09",
+      "end": "",
+      "details": { "en": [], "az": [] }
+    },
+    {
+      "degree": { "en": "BSc Industrial Engineering", "az": "BSc Sənaye Mühəndisliyi" },
+      "school": { "en": "Azerbaijan State University of Economics", "az": "Azərbaycan Dövlət İqtisad Universiteti" },
+      "start": "2021-09",
+      "end": "2025-07",
+      "details": { "en": [], "az": [] }
+    }
+  ],
+  "projects": [
+    {
+      "title": { "en": "UK Air Quality Forecasting", "az": "Böyük Britaniya Hava Keyfiyyətinin Proqnozlaşdırılması" },
+      "desc": { "en": "End-to-end data science analysis of UK PM2.5 air quality using OpenAQ data. Includes data collection, EDA, feature engineering, and time-series forecasting using meteorological data.", "az": "OpenAQ məlumatlarından istifadə edərək Böyük Britaniyada PM2.5 hava keyfiyyətinin uçdan-uca data elmi təhlili. Məlumatların toplanması, EDA, xüsusiyyət mühəndisliyi və meteoroloji məlumatlardan istifadə edərək zaman seriyalarının proqnozlaşdırılmasını əhatə edir." },
+      "tools": ["Python", "pandas", "scikit-learn", "OpenAQ"],
+      "techniques": { "en": "API data, time-series forecasting, machine learning", "az": "API data, zaman sıraları proqnozu, maşın öyrənməsi" },
+      "category": "Machine Learning",
+      "github": "https://github.com/KhalilAlak/IJC437-Air-Quality",
+      "demo": "",
+      "image": "",
+      "featured": true
+    },
+    {
+      "title": { "en": "Air Quality Visualisation", "az": "Hava Keyfiyyətinin Vizuallaşdırılması" },
+      "desc": { "en": "Comprehensive visual analysis of air pollution across major UK cities. Adheres to the ASSERT framework and the Grammar of Graphics to build robust data stories.", "az": "Böyük Britaniyanın əsas şəhərlərində hava çirklənməsinin hərtərəfli vizual təhlili. Etibarlı məlumat hekayələri qurmaq üçün ASSERT çərçivəsinə və Qrafik Qrammatikasına riayət olunur." },
+      "tools": ["R", "ggplot2", "sf", "leaflet"],
+      "techniques": { "en": "Data storytelling, ASSERT framework, spatial mapping", "az": "Data hekayəsi, ASSERT çərçivəsi, məkan xəritələri" },
+      "category": "Visualisation",
+      "github": "https://github.com/KhalilAlak/IJC445-Air-Quality-Visualisation",
+      "demo": "",
+      "image": "",
+      "featured": true
+    },
+    {
+      "title": { "en": "IBM DS: Applied Data Science Capstone", "az": "IBM DS: Tətbiqi Data Elmi Capstone" },
+      "desc": { "en": "Capstone for the IBM Data Science Professional Certificate: EDA, interactive maps and classification models predicting SpaceX Falcon 9 first-stage landing success.", "az": "IBM Data Science Professional Sertifikatı üçün son layihə: SpaceX Falcon 9 birinci mərhələsinin eniş uğurunu proqnozlaşdırmaq üçün EDA, interaktiv xəritələr və təsnifat modelləri." },
+      "tools": ["Python", "scikit-learn", "folium", "Dash"],
+      "techniques": { "en": "Predictive modelling, classification, spatial dashboards", "az": "Proqnoz modelləri, təsnifat, məkan dashboardları" },
+      "category": "Machine Learning",
+      "github": "https://github.com/KhalilAlak/IBM_DS_Final-Assignment",
+      "demo": "",
+      "image": "",
+      "featured": true
+    },
+    {
+      "title": { "en": "Tableau Dashboards Portfolio", "az": "Tableau Dashboard Portfeli" },
+      "desc": { "en": "A collection of interactive Tableau dashboards built to explore retail, finance, and socio-economic datasets.", "az": "Pərakəndə satış, maliyyə və sosial-iqtisadi məlumat dəstlərini araşdırmaq üçün qurulmuş interaktiv Tableau dashboardları." },
+      "tools": ["Tableau"],
+      "techniques": { "en": "Interactive visualisation, data storytelling", "az": "İnteraktiv vizuallaşdırma, data hekayəsi" },
+      "category": "Visualisation",
+      "github": "https://github.com/KhalilAlak/Tableau",
+      "demo": "",
+      "image": "",
+      "featured": false
+    },
+    {
+      "title": { "en": "University Python Portfolio (TUoS_Python)", "az": "Universitet Python Portfeli (TUoS_Python)" },
+      "desc": { "en": "Python programming work from MSc Data Science modules, showcasing data structures, algorithms, object-oriented programming, and API interactions.", "az": "Məlumat strukturlarını, alqoritmləri, obyektyönümlü proqramlaşdırmanı və API ilə işi nümayiş etdirən Data Science magistr modullarından Python işləri." },
+      "tools": ["Python", "pandas", "NumPy", "requests"],
+      "techniques": { "en": "OOP, API integration, data structures", "az": "OOP, API inteqrasiyası, data strukturları" },
+      "category": "Programming",
+      "github": "https://github.com/KhalilAlak/TUoS_Python",
+      "demo": "",
+      "image": "",
+      "featured": false
+    },
+    {
+      "title": { "en": "IBM DS: Extracting & Visualizing Stock Data", "az": "IBM DS: Səhm Məlumatlarının Çıxarılması və Vizuallaşdırılması" },
+      "desc": { "en": "An IBM Data Science certification project focused on web scraping financial data, using yfinance, and plotting historical stock performance.", "az": "Maliyyə məlumatlarının vebdən toplanmasına, yfinance istifadəsinə və tarixi səhm performansının qrafikləşdirilməsinə yönəlmiş IBM Data Science layihəsi." },
+      "tools": ["Python", "BeautifulSoup", "yfinance", "plotly"],
+      "techniques": { "en": "Web scraping, financial analytics", "az": "Veb scraping, maliyyə analitikası" },
+      "category": "Programming",
+      "github": "https://github.com/KhalilAlak/IBM_DS_Extracting-and-Visualizing-Stock-Data",
+      "demo": "",
+      "image": "",
+      "featured": false
+    },
+    {
+      "title": { "en": "British Social Attitudes 2019 – R Analysis", "az": "Britaniya Sosial Baxışlar 2019 – R Təhlili" },
+      "desc": { "en": "End-to-end analysis of the 2019 British Social Attitudes Survey using R: data cleaning, factor handling, exploratory visualisation, and modelling around attitudes to poverty, welfare, and politics.", "az": "R ilə 2019 Britaniya Sosial Baxışlar Sorğusunun uçdan-uca təhlili: yoxsulluq, rifah və siyasətə münasibət ətrafında data təmizləmə, faktorlarla iş, vizuallaşdırma və modelləşdirmə." },
+      "tools": ["R", "tidyverse", "ggplot2"],
+      "techniques": { "en": "Data cleaning, EDA, visualisation, survey data", "az": "Data təmizləmə, EDA, vizuallaşdırma, sorğu dataları" },
+      "category": "Statistics",
+      "github": "https://github.com/KhalilAlak/British-Social-Attitudes-Analysis-2019",
+      "demo": "",
+      "image": "",
+      "featured": false
+    },
+    {
+      "title": { "en": "SQL Practice – Data Querying & Analysis", "az": "SQL Təcrübəsi – Sorğu və Təhlil" },
+      "desc": { "en": "SQL exercises focusing on querying, joins, aggregation, window functions, and analytics patterns for relational data.", "az": "Sorğu, joins, aqreqasiya, window funksiyaları və relational datalarla analitik nümunələrə yönəlmiş SQL tapşırıqları." },
+      "tools": ["SQL"],
+      "techniques": { "en": "Joins, aggregation, filtering, window functions", "az": "Joins, aqreqasiya, filtrləmə, window funksiyaları" },
+      "category": "Programming",
+      "github": "https://github.com/KhalilAlak/DSA_SQL",
+      "demo": "",
+      "image": "",
+      "featured": false
+    },
+    {
+      "title": { "en": "Dashboards in Excel & Power BI", "az": "Excel və Power BI Dashboardları" },
+      "desc": { "en": "Interactive dashboards for tracking KPIs and trends, designed for clear storytelling, drill-down exploration, and stakeholder-friendly visuals.", "az": "KPI və trendləri izləmək üçün interaktiv dashboardlar: aydın hekayə, detallı araşdırma və istifadəçi dostu vizual dizayn." },
+      "tools": ["Excel", "Power BI"],
+      "techniques": { "en": "KPI design, dashboard layout, visual storytelling", "az": "KPI dizaynı, dashboard tərtibatı, vizual hekayə" },
+      "category": "Visualisation",
+      "github": "https://github.com/KhalilAlak/Dashboards",
+      "demo": "",
+      "image": "",
+      "featured": false
+    }
+  ],
+  "certificates": [],
+  "awards": [],
+  "posts": [],
+  "settings": {
+    "accent": "#c8f560",
+    "showSections": { "about": true, "journey": true, "projects": true, "certificates": true, "awards": true, "blog": true, "contact": true }
+  }
+}
