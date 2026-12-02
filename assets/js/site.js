@@ -278,7 +278,7 @@
     const exp = C.experience || [], edu = C.education || [];
     if (show("journey") && (exp.length || edu.length)) {
       // total years worked = union of all work intervals (overlaps counted once)
-      const iv = exp.filter(e => e.start).map(e => [toNum(e.start), toNum(e.end)]).sort((a, b) => a[0] - b[0]);
+      const iv = exp.filter(e => e.start && !e.volunteer).map(e => [toNum(e.start), toNum(e.end)]).sort((a, b) => a[0] - b[0]);
       let years = 0, cs = null, ce = null;
       iv.forEach(([a, b]) => { if (cs === null || a > ce) { if (cs !== null) years += ce - cs; cs = a; ce = b; } else ce = Math.max(ce, b); });
       if (cs !== null) years += ce - cs;

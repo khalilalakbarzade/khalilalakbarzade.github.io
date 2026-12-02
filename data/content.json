@@ -1,77 +1,485 @@
 {
   "profile": {
-    "name": { "en": "Khalil Alakbarzade", "az": "Xəlil Ələkbərzadə" },
-    "role": { "en": "Data Scientist", "az": "Data Scientist" },
-    "tagline": { "en": "Data Science MSc · Industrial Engineering background · Analytics & ML", "az": "Data Science magistri · Sənaye Mühəndisliyi bazası · Analitika və ML" },
+    "name": {
+      "en": "Khalil Alakbarzade",
+      "az": "Xəlil Ələkbərzadə"
+    },
+    "role": {
+      "en": "Data Scientist",
+      "az": "Data Scientist"
+    },
+    "tagline": {
+      "en": "MSc Data Science (Distinction) · Machine learning & operational optimisation",
+      "az": "MSc Data Science (Fərqlənmə) · Maşın öyrənməsi və əməliyyat optimallaşdırması"
+    },
     "heroIntro": {
-      "en": "I turn complex, real-world data into clear insights and practical decisions — with a focus on supply chains, telecom and advanced analytics.",
-      "az": "Mürəkkəb, real dataları aydın nəticələrə və praktik qərarlara çevirirəm — təchizat zənciri, telekommunikasiya və qabaqcıl analitika fokusunda."
+      "en": "Data Scientist specialising in machine learning and operational optimisation — from an award-winning AI platform to fraud detection on live telecom data.",
+      "az": "Maşın öyrənməsi və əməliyyat optimallaşdırması üzrə ixtisaslaşmış Data Scientist — mükafatlı AI platformasından canlı telekom datası üzərində fırıldaqçılığın aşkarlanmasına qədər."
     },
     "about": {
-      "en": "I am an MSc Data Science student at the University of Sheffield with a strong foundation in Industrial Engineering, specialising in data analysis, machine learning and data visualisation.\n\nI thrive on tackling complex problems with real-world data — missing values, messy structures and hard questions included. My goal is to build reliable, ethical and interpretable data solutions that bridge technical modelling and real business value.",
-      "az": "Sheffield Universitetində Data Science magistr tələbəsiyəm; Sənaye Mühəndisliyi bazam var və data analizi, maşın öyrənməsi və vizuallaşdırma üzrə ixtisaslaşıram.\n\nReal datalarla — çatışmayan dəyərlər, qarışıq strukturlar və çətin suallar daxil — mürəkkəb problemləri həll etməyi sevirəm. Məqsədim texniki modelləşdirməni real biznes dəyəri ilə birləşdirən etibarlı, etik və izah edilə bilən data həlləri qurmaqdır."
+      "en": "I'm a Data Scientist specialising in machine learning and operational optimisation. I completed my MSc in Data Science at the University of Sheffield with Distinction, after graduating first in my cohort in Industrial Engineering.\n\nI contributed to the production build of LibrAI, an AI video-intelligence platform that won First Prize and the People's Choice Award at the Sheffield Data & Design Hackathon 2026, and developed SIM-box fraud-detection models on live telecom CRM data with Smartel. I combine strong Python, SQL and statistical modelling with hands-on experience of workforce, process and supply-chain optimisation — and I'm now deepening the operations side with an MBA in Logistics and Supply Chain Management.",
+      "az": "Maşın öyrənməsi və əməliyyat optimallaşdırması üzrə ixtisaslaşmış Data Scientist-əm. Sənaye Mühəndisliyini qrupda birinci yerlə bitirdikdən sonra Sheffild Universitetində Data Science magistraturasını fərqlənmə ilə başa vurmuşam.\n\nSheffield Data & Design Hackathon 2026-da birinci yer və Tamaşaçı Mükafatı qazanan AI video-intellekt platforması LibrAI-ın istehsal versiyasının qurulmasında iştirak etmişəm, Smartel ilə canlı telekom CRM datası üzərində SIM-box fırıldaqçılığını aşkarlayan modellər hazırlamışam. Güclü Python, SQL və statistik modelləşdirmə bacarıqlarını işçi qüvvəsi, proses və təchizat zənciri optimallaşdırması üzrə praktik təcrübə ilə birləşdirirəm. Hazırda Logistika və Təchizat Zəncirinin İdarə Edilməsi üzrə MBA ilə əməliyyat tərəfini dərinləşdirirəm."
     },
-    "status": { "en": "Open to data science roles & collaborations", "az": "Data science rolları və əməkdaşlıqlara açığam" },
+    "status": {
+      "en": "Open to data science roles & collaborations",
+      "az": "Data science rolları və əməkdaşlıqlara açığam"
+    },
     "available": true,
-    "location": { "en": "Sheffield, UK", "az": "Sheffild, Böyük Britaniya" },
+    "location": {
+      "en": "Baku, Azerbaijan",
+      "az": "Bakı, Azərbaycan"
+    },
     "email": "alakbarzadekhalil@gmail.com",
     "photo": "/assets/profile.jpg",
     "cv": "/Khalil_Alakbarzade_CV.pdf",
     "socials": [
-      { "label": "GitHub", "url": "https://github.com/KhalilAlak" },
-      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/khalilalakbarzade" }
+      {
+        "label": "GitHub",
+        "url": "https://github.com/KhalilAlak"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/khalilalakbarzade"
+      }
     ]
   },
   "skills": [
     {
-      "group": { "en": "Data & Analytics", "az": "Data və Analitika" },
+      "group": {
+        "en": "Machine Learning & Forecasting",
+        "az": "Maşın öyrənməsi və proqnozlaşdırma"
+      },
       "items": {
-        "en": ["Data cleaning & wrangling", "Exploratory data analysis (EDA)", "Statistical modelling", "Time-series forecasting", "Data visualisation & storytelling"],
-        "az": ["Data təmizləmə və transformasiya", "Kəşfiyyat xarakterli data analizi (EDA)", "Statistik modelləşdirmə", "Zaman sıralarının proqnozlaşdırılması", "Data vizuallaşdırma və hekayə"]
+        "en": [
+          "Time-series, demand & supply forecasting",
+          "Regression & classification",
+          "Anomaly detection",
+          "Feature engineering & statistical modelling",
+          "Deep learning & neural networks",
+          "NLP, Transformers / LLMs",
+          "Data mining, scenario & risk analysis"
+        ],
+        "az": [
+          "Zaman sıraları, tələb və təklif proqnozu",
+          "Reqressiya və təsnifat",
+          "Anomaliyaların aşkarlanması",
+          "Feature engineering və statistik modelləşdirmə",
+          "Dərin öyrənmə və neyron şəbəkələr",
+          "NLP, Transformers / LLM-lər",
+          "Data mining, ssenari və risk təhlili"
+        ]
       }
     },
     {
-      "group": { "en": "Tools & Programming", "az": "Alətlər və Proqramlaşdırma" },
+      "group": {
+        "en": "Programming",
+        "az": "Proqramlaşdırma"
+      },
       "items": {
-        "en": ["Python (pandas, NumPy, scikit-learn)", "R (tidyverse, ggplot2)", "SQL", "SPSS", "Tableau · Power BI · Excel", "Git / GitHub"],
+        "en": [
+          "Python (pandas, NumPy, scikit-learn, Matplotlib, Plotly, Flask)",
+          "SQL (Oracle SQL Developer)",
+          "R (tidyverse, ggplot2)",
+          "PySpark"
+        ],
         "az": []
+      }
+    },
+    {
+      "group": {
+        "en": "Data Engineering & Platforms",
+        "az": "Data mühəndisliyi və platformalar"
+      },
+      "items": {
+        "en": [
+          "Databricks",
+          "Data pipelines & batch ingestion",
+          "Model deployment (Flask APIs)",
+          "Git / GitHub",
+          "AWS · Azure",
+          "KNIME"
+        ],
+        "az": [
+          "Databricks",
+          "Data pipeline-lar və batch ingestion",
+          "Model deployment (Flask API-lər)",
+          "Git / GitHub",
+          "AWS · Azure",
+          "KNIME"
+        ]
+      }
+    },
+    {
+      "group": {
+        "en": "Visualisation & BI",
+        "az": "Vizuallaşdırma və BI"
+      },
+      "items": {
+        "en": [
+          "Power BI",
+          "Tableau",
+          "Excel (Power Query, Pivot Tables)",
+          "IBM SPSS",
+          "Matplotlib · ggplot2 · Plotly"
+        ],
+        "az": []
+      }
+    },
+    {
+      "group": {
+        "en": "Operations & Domain",
+        "az": "Əməliyyatlar və sahə bilikləri"
+      },
+      "items": {
+        "en": [
+          "Workforce & resource planning",
+          "Supply-chain optimisation",
+          "Process optimisation",
+          "Lean manufacturing",
+          "ERP / MRP",
+          "Time-and-motion studies"
+        ],
+        "az": [
+          "İşçi qüvvəsi və resurs planlaması",
+          "Təchizat zəncirinin optimallaşdırılması",
+          "Proses optimallaşdırması",
+          "Arıq (lean) istehsal",
+          "ERP / MRP",
+          "Vaxt və hərəkət tədqiqatları"
+        ]
       }
     }
   ],
-  "marquee": ["Python", "R", "SQL", "Machine Learning", "Forecasting", "Tableau", "Power BI", "SPSS", "ggplot2", "scikit-learn", "EDA", "Data Storytelling"],
-  "languages": [
-    { "name": { "en": "Azerbaijani", "az": "Azərbaycan dili" }, "level": { "en": "Native", "az": "Ana dili" }, "pct": 100 },
-    { "name": { "en": "English", "az": "İngilis dili" }, "level": { "en": "Fluent", "az": "Səlis" }, "pct": 90 },
-    { "name": { "en": "Turkish", "az": "Türk dili" }, "level": { "en": "Fluent", "az": "Səlis" }, "pct": 90 },
-    { "name": { "en": "Russian", "az": "Rus dili" }, "level": { "en": "Intermediate", "az": "Orta" }, "pct": 55 }
+  "marquee": [
+    "Python",
+    "SQL",
+    "PySpark",
+    "Databricks",
+    "Machine Learning",
+    "NLP",
+    "Transformers",
+    "Forecasting",
+    "Anomaly Detection",
+    "Power BI",
+    "Tableau",
+    "Supply Chain"
   ],
-  "interests": {
-    "en": ["Advanced business analytics & strategy", "Supply chain optimisation", "Industrial & manufacturing analytics", "Social survey data & public attitudes"],
-    "az": ["Qabaqcıl biznes analitikası və strategiya", "Təchizat zəncirinin optimallaşdırılması", "Sənaye və istehsal analitikası", "Sosial sorğu dataları və ictimai rəylər"]
-  },
-  "experience": [],
-  "education": [
+  "languages": [
     {
-      "degree": { "en": "MSc Data Science", "az": "MSc Data Science" },
-      "school": { "en": "University of Sheffield, UK", "az": "Sheffild Universiteti, Böyük Britaniya" },
-      "start": "2025-09",
-      "end": "",
-      "details": { "en": [], "az": [] }
+      "name": {
+        "en": "Azerbaijani",
+        "az": "Azərbaycan dili"
+      },
+      "level": {
+        "en": "Native",
+        "az": "Ana dili"
+      },
+      "pct": 100
     },
     {
-      "degree": { "en": "BSc Industrial Engineering", "az": "BSc Sənaye Mühəndisliyi" },
-      "school": { "en": "Azerbaijan State University of Economics", "az": "Azərbaycan Dövlət İqtisad Universiteti" },
+      "name": {
+        "en": "English",
+        "az": "İngilis dili"
+      },
+      "level": {
+        "en": "C1",
+        "az": "C1"
+      },
+      "pct": 85
+    },
+    {
+      "name": {
+        "en": "Turkish",
+        "az": "Türk dili"
+      },
+      "level": {
+        "en": "C1",
+        "az": "C1"
+      },
+      "pct": 85
+    },
+    {
+      "name": {
+        "en": "Russian",
+        "az": "Rus dili"
+      },
+      "level": {
+        "en": "B1",
+        "az": "B1"
+      },
+      "pct": 50
+    }
+  ],
+  "interests": {
+    "en": [
+      "Machine learning for operations",
+      "Supply chain & logistics analytics",
+      "Fraud & anomaly detection",
+      "NLP & AI products",
+      "Process & workforce optimisation"
+    ],
+    "az": [
+      "Əməliyyatlar üçün maşın öyrənməsi",
+      "Təchizat zənciri və logistika analitikası",
+      "Fırıldaqçılıq və anomaliyaların aşkarlanması",
+      "NLP və AI məhsulları",
+      "Proses və işçi qüvvəsi optimallaşdırması"
+    ]
+  },
+  "experience": [
+    {
+      "role": {
+        "en": "Data Scientist",
+        "az": "Data Scientist"
+      },
+      "org": {
+        "en": "LibrAI · University of Sheffield Library",
+        "az": "LibrAI · Sheffild Universiteti Kitabxanası"
+      },
+      "location": {
+        "en": "Sheffield, UK",
+        "az": "Sheffild, Böyük Britaniya"
+      },
+      "start": "2026-03",
+      "end": "2026-06",
+      "bullets": {
+        "en": [
+          "Part of a 4-person team that won First Prize and the People's Choice Award at the Sheffield Data & Design Hackathon 2026 with an AI video-intelligence platform; the prototype was selected by the University Library to move into production.",
+          "Platform projected to save £14,500+ of manual transcription and cataloguing effort.",
+          "Built a Python NLP pipeline (OpenAI Whisper ASR, automated SRT subtitles, LLM summarisation, entity extraction, topic classification) with a Flask backend, batch video ingestion, JSON metadata stores and a full-text search dashboard.",
+          "Presented progress, trade-offs and model behaviour to non-technical library stakeholders."
+        ],
+        "az": [
+          "Sheffield Data & Design Hackathon 2026-da AI video-intellekt platforması ilə birinci yer və Tamaşaçı Mükafatı qazanan 4 nəfərlik komandanın üzvü; prototip Universitet Kitabxanası tərəfindən istehsala keçirilmək üçün seçildi.",
+          "Platformanın əl ilə transkripsiya və kataloqlaşdırma işində £14,500+ qənaət edəcəyi proqnozlaşdırılır.",
+          "Flask backend, batch video ingestion, JSON metadata və tam mətnli axtarış paneli ilə Python NLP pipeline qurdum (OpenAI Whisper ASR, avtomatik SRT subtitrlər, LLM xülasələmə, entity çıxarışı, mövzu təsnifatı).",
+          "Gedişatı, kompromisləri və modelin davranışını texniki olmayan kitabxana nümayəndələrinə təqdim etdim."
+        ]
+      },
+      "tags": [
+        "Python",
+        "NLP",
+        "Whisper",
+        "LLMs",
+        "Flask"
+      ],
+      "volunteer": false
+    },
+    {
+      "role": {
+        "en": "Data Scientist (Industry Partnership)",
+        "az": "Data Scientist (Sənaye tərəfdaşlığı)"
+      },
+      "org": {
+        "en": "Smartel · with University of Sheffield",
+        "az": "Smartel · Sheffild Universiteti ilə"
+      },
+      "location": {
+        "en": "Sheffield, UK",
+        "az": "Sheffild, Böyük Britaniya"
+      },
+      "start": "2026-01",
+      "end": "2026-08",
+      "bullets": {
+        "en": [
+          "Developed a SIM-box fraud-detection system on live CRM and telecom network data — a fraud type driving ~$5bn in annual industry losses — combining time-series anomaly detection with transformer-based models.",
+          "Engineered temporal features from call-detail records and subscriber data; benchmarked anomaly-detection models to maximise fraud recall while controlling false positives on highly imbalanced data.",
+          "Validated data reliability and worked within data-governance constraints on sensitive live customer data."
+        ],
+        "az": [
+          "Canlı CRM və telekom şəbəkə datası üzərində SIM-box fırıldaqçılığını aşkarlayan sistem hazırladım — sənayeyə illik ~$5 mlrd zərər vuran fırıldaq növü — zaman sıraları üzrə anomaliya aşkarlanmasını transformer modelləri ilə birləşdirərək.",
+          "Zəng qeydləri (CDR) və abunəçi datasından zaman əsaslı xüsusiyyətlər yaratdım; yüksək balanssız datada yanlış həyəcanları nəzarətdə saxlayaraq fırıldaq recall-unu maksimallaşdırmaq üçün modelləri müqayisə etdim.",
+          "Həssas canlı müştəri datası üzərində data etibarlılığını yoxladım və data idarəetməsi məhdudiyyətləri çərçivəsində işlədim."
+        ]
+      },
+      "tags": [
+        "Python",
+        "Anomaly Detection",
+        "Transformers",
+        "Time Series",
+        "Telecom"
+      ],
+      "volunteer": false
+    },
+    {
+      "role": {
+        "en": "Industrial Engineer Intern",
+        "az": "Sənaye Mühəndisi (təcrübəçi)"
+      },
+      "org": {
+        "en": "GILTEX",
+        "az": "GILTEX"
+      },
+      "location": {
+        "en": "Baku, Azerbaijan",
+        "az": "Bakı, Azərbaycan"
+      },
+      "start": "2025-02",
+      "end": "2025-07",
+      "bullets": {
+        "en": [
+          "Collected and analysed operational data from production workflows and time-and-motion studies, using statistical analysis in Excel to quantify inefficiencies and bottlenecks and drive process optimisation.",
+          "Analysed demand and inventory data to inform resource-allocation and stock-control decisions, reducing waste; evaluated workforce- and machine-utilisation scenarios for lean-manufacturing and cost-reduction initiatives.",
+          "Translated findings into data-driven recommendations for engineering and operations stakeholders."
+        ],
+        "az": [
+          "İstehsal axınlarından və vaxt-hərəkət tədqiqatlarından əməliyyat datası toplayıb təhlil etdim; Excel-də statistik təhlillə səmərəsizlikləri və darboğazları ölçərək proses optimallaşdırmasına töhfə verdim.",
+          "Resurs bölgüsü və ehtiyat nəzarəti qərarları üçün tələb və inventar datasını təhlil etdim, israfı azaltdım; arıq istehsal və xərclərin azaldılması üçün işçi qüvvəsi və avadanlıq istifadəsi ssenarilərini qiymətləndirdim.",
+          "Nəticələri mühəndislik və əməliyyat komandaları üçün data əsaslı tövsiyələrə çevirdim."
+        ]
+      },
+      "tags": [
+        "Excel",
+        "Lean",
+        "Supply Chain",
+        "Process Optimisation"
+      ],
+      "volunteer": false
+    },
+    {
+      "role": {
+        "en": "Project Management Volunteer",
+        "az": "Layihə idarəetməsi üzrə könüllü"
+      },
+      "org": {
+        "en": "“Miqrasiya Könüllüsü” & “Gənc Könüllülər” Public Unions",
+        "az": "“Miqrasiya Könüllüsü” və “Gənc Könüllülər” İctimai Birlikləri"
+      },
+      "location": {
+        "en": "Baku, Azerbaijan",
+        "az": "Bakı, Azərbaycan"
+      },
+      "start": "2022",
+      "end": "2025",
+      "bullets": {
+        "en": [
+          "Co-developed grant-winning project proposals, budget and expense planning, and stakeholder coordination."
+        ],
+        "az": [
+          "Qrant qazanan layihə təkliflərinin hazırlanmasında, büdcə və xərc planlamasında və tərəfdaşlarla koordinasiyada iştirak etdim."
+        ]
+      },
+      "tags": [
+        "Project Management",
+        "Budgeting"
+      ],
+      "volunteer": true
+    }
+  ],
+  "education": [
+    {
+      "degree": {
+        "en": "MBA Logistics and Supply Chain Management",
+        "az": "MBA Logistika və Təchizat Zəncirinin İdarə Edilməsi"
+      },
+      "school": {
+        "en": "Azerbaijan State University of Economics (UNEC), Baku",
+        "az": "Azərbaycan Dövlət İqtisad Universiteti (UNEC), Bakı"
+      },
+      "start": "2026-09",
+      "end": "2028-07",
+      "details": {
+        "en": [
+          "In progress.",
+          "Focus: global supply-chain strategy, logistics operations management, sustainable procurement and enterprise resource planning."
+        ],
+        "az": [
+          "Davam edir.",
+          "Fokus: qlobal təchizat zənciri strategiyası, logistika əməliyyatlarının idarə edilməsi, davamlı satınalma və müəssisə resurslarının planlaşdırılması (ERP)."
+        ]
+      }
+    },
+    {
+      "degree": {
+        "en": "MSc Data Science",
+        "az": "MSc Data Science"
+      },
+      "school": {
+        "en": "University of Sheffield, UK",
+        "az": "Sheffild Universiteti, Böyük Britaniya"
+      },
+      "start": "2025-09",
+      "end": "2026-09",
+      "details": {
+        "en": [
+          "Grade: Distinction (overall mark 75).",
+          "Focus: machine learning, statistical modelling, data visualisation, big-data analytics (PySpark) and responsible data science; coursework delivered as reproducible, version-controlled projects."
+        ],
+        "az": [
+          "Qiymət: Fərqlənmə (ümumi bal 75).",
+          "Fokus: maşın öyrənməsi, statistik modelləşdirmə, data vizuallaşdırma, böyük data analitikası (PySpark) və məsuliyyətli data elmi; tapşırıqlar təkrarlana bilən, versiya nəzarətli layihələr kimi hazırlanıb."
+        ]
+      }
+    },
+    {
+      "degree": {
+        "en": "BSc Industrial Engineering",
+        "az": "BSc Sənaye Mühəndisliyi"
+      },
+      "school": {
+        "en": "Azerbaijan State University of Economics (UNEC), Baku",
+        "az": "Azərbaycan Dövlət İqtisad Universiteti (UNEC), Bakı"
+      },
       "start": "2021-09",
       "end": "2025-07",
-      "details": { "en": [], "az": [] }
+      "details": {
+        "en": [
+          "GPA 3.5/4.0 · Ranked 1st in cohort.",
+          "Focus: supply-chain optimisation, process optimisation, lean manufacturing, ERP/MRP and operations research."
+        ],
+        "az": [
+          "ÜOMG 3.5/4.0 · Qrupda 1-ci yer.",
+          "Fokus: təchizat zəncirinin optimallaşdırılması, proses optimallaşdırması, arıq istehsal, ERP/MRP və əməliyyatlar tədqiqatı."
+        ]
+      }
     }
   ],
   "projects": [
     {
-      "title": { "en": "UK Air Quality Forecasting", "az": "Böyük Britaniya Hava Keyfiyyətinin Proqnozlaşdırılması" },
-      "desc": { "en": "End-to-end data science analysis of UK PM2.5 air quality using OpenAQ data. Includes data collection, EDA, feature engineering, and time-series forecasting using meteorological data.", "az": "OpenAQ məlumatlarından istifadə edərək Böyük Britaniyada PM2.5 hava keyfiyyətinin uçdan-uca data elmi təhlili. Məlumatların toplanması, EDA, xüsusiyyət mühəndisliyi və meteoroloji məlumatlardan istifadə edərək zaman seriyalarının proqnozlaşdırılmasını əhatə edir." },
-      "tools": ["Python", "pandas", "scikit-learn", "OpenAQ"],
-      "techniques": { "en": "API data, time-series forecasting, machine learning", "az": "API data, zaman sıraları proqnozu, maşın öyrənməsi" },
+      "title": {
+        "en": "LibrAI — AI Video-Intelligence Platform",
+        "az": "LibrAI — AI Video-İntellekt Platforması"
+      },
+      "desc": {
+        "en": "First Prize & People's Choice winner at the Sheffield Data & Design Hackathon 2026. Makes university video content searchable and accessible with Whisper transcription, automatic subtitles, LLM summaries, entity extraction and topic classification; selected by the University Library for production.",
+        "az": "Sheffield Data & Design Hackathon 2026-da birinci yer və Tamaşaçı Mükafatı qalibi. Whisper transkripsiyası, avtomatik subtitrlər, LLM xülasələri, entity çıxarışı və mövzu təsnifatı ilə universitet video məzmununu axtarıla bilən və əlçatan edir; Universitet Kitabxanası tərəfindən istehsal üçün seçilib."
+      },
+      "tools": [
+        "Python",
+        "Whisper",
+        "LLMs",
+        "Flask",
+        "NLP"
+      ],
+      "techniques": {
+        "en": "ASR, LLM summarisation, entity extraction, full-text search",
+        "az": "ASR, LLM xülasələmə, entity çıxarışı, tam mətnli axtarış"
+      },
+      "category": "NLP / AI",
+      "github": "https://github.com/KhalilAlak/LibrAI",
+      "demo": "",
+      "image": "",
+      "featured": true
+    },
+    {
+      "title": {
+        "en": "Forecasting Urban Air Pollution",
+        "az": "Şəhər Hava Çirklənməsinin Proqnozlaşdırılması"
+      },
+      "desc": {
+        "en": "End-to-end forecasting of PM2.5 across four UK cities: automated API data collection, cleaning, EDA, lagged/seasonal feature engineering and weather-enhanced regression models evaluated on RMSE, MAE and R². Meteorological features materially improved forecast accuracy.",
+        "az": "Böyük Britaniyanın dörd şəhərində PM2.5-in uçdan-uca proqnozlaşdırılması: avtomatik API data toplanması, təmizləmə, EDA, gecikmə/mövsümi xüsusiyyətlər və hava datası ilə gücləndirilmiş reqressiya modelləri (RMSE, MAE, R²). Meteoroloji xüsusiyyətlər proqnoz dəqiqliyini nəzərəçarpacaq dərəcədə artırdı."
+      },
+      "tools": [
+        "R",
+        "Time Series",
+        "OpenAQ API",
+        "Regression"
+      ],
+      "techniques": {
+        "en": "API data collection, lagged & seasonal features, forecasting",
+        "az": "API data toplanması, gecikmə və mövsümi xüsusiyyətlər, proqnozlaşdırma"
+      },
       "category": "Machine Learning",
       "github": "https://github.com/KhalilAlak/IJC437-Air-Quality",
       "demo": "",
@@ -79,65 +487,94 @@
       "featured": true
     },
     {
-      "title": { "en": "Air Quality Visualisation", "az": "Hava Keyfiyyətinin Vizuallaşdırılması" },
-      "desc": { "en": "Comprehensive visual analysis of air pollution across major UK cities. Adheres to the ASSERT framework and the Grammar of Graphics to build robust data stories.", "az": "Böyük Britaniyanın əsas şəhərlərində hava çirklənməsinin hərtərəfli vizual təhlili. Etibarlı məlumat hekayələri qurmaq üçün ASSERT çərçivəsinə və Qrafik Qrammatikasına riayət olunur." },
-      "tools": ["R", "ggplot2", "sf", "leaflet"],
-      "techniques": { "en": "Data storytelling, ASSERT framework, spatial mapping", "az": "Data hekayəsi, ASSERT çərçivəsi, məkan xəritələri" },
-      "category": "Visualisation",
-      "github": "https://github.com/KhalilAlak/IJC445-Air-Quality-Visualisation",
-      "demo": "",
-      "image": "",
-      "featured": true
-    },
-    {
-      "title": { "en": "IBM DS: Applied Data Science Capstone", "az": "IBM DS: Tətbiqi Data Elmi Capstone" },
-      "desc": { "en": "Capstone for the IBM Data Science Professional Certificate: EDA, interactive maps and classification models predicting SpaceX Falcon 9 first-stage landing success.", "az": "IBM Data Science Professional Sertifikatı üçün son layihə: SpaceX Falcon 9 birinci mərhələsinin eniş uğurunu proqnozlaşdırmaq üçün EDA, interaktiv xəritələr və təsnifat modelləri." },
-      "tools": ["Python", "scikit-learn", "folium", "Dash"],
-      "techniques": { "en": "Predictive modelling, classification, spatial dashboards", "az": "Proqnoz modelləri, təsnifat, məkan dashboardları" },
+      "title": {
+        "en": "Santander Next-Best-Product Prediction",
+        "az": "Santander: Növbəti Ən Uyğun Məhsulun Proqnozu"
+      },
+      "desc": {
+        "en": "Multi-label recommender predicting each customer's next banking product from historical behaviour, comparing CatBoost with sequence transformers (SASRec) and evaluated on ranking metrics.",
+        "az": "Müştərinin keçmiş davranışına əsasən növbəti bank məhsulunu proqnozlaşdıran multi-label tövsiyə sistemi; CatBoost və sequence transformer (SASRec) modelləri reytinq metrikaları ilə müqayisə olunur."
+      },
+      "tools": [
+        "Python",
+        "CatBoost",
+        "SASRec",
+        "Transformers"
+      ],
+      "techniques": {
+        "en": "Recommender systems, multi-label classification, ranking metrics",
+        "az": "Tövsiyə sistemləri, multi-label təsnifat, reytinq metrikaları"
+      },
       "category": "Machine Learning",
-      "github": "https://github.com/KhalilAlak/IBM_DS_Final-Assignment",
+      "github": "https://github.com/KhalilAlak/Santander-Bank-Next-Best-Product-Prediction",
       "demo": "",
       "image": "",
       "featured": true
     },
     {
-      "title": { "en": "Tableau Dashboards Portfolio", "az": "Tableau Dashboard Portfeli" },
-      "desc": { "en": "A collection of interactive Tableau dashboards built to explore retail, finance, and socio-economic datasets.", "az": "Pərakəndə satış, maliyyə və sosial-iqtisadi məlumat dəstlərini araşdırmaq üçün qurulmuş interaktiv Tableau dashboardları." },
-      "tools": ["Tableau"],
-      "techniques": { "en": "Interactive visualisation, data storytelling", "az": "İnteraktiv vizuallaşdırma, data hekayəsi" },
-      "category": "Visualisation",
-      "github": "https://github.com/KhalilAlak/Tableau",
+      "title": {
+        "en": "ICLR Submission Analysis at Scale",
+        "az": "ICLR Təqdimatlarının Genişmiqyaslı Təhlili"
+      },
+      "desc": {
+        "en": "Distributed PySpark analysis of ~55k ICLR research submissions to surface acceptance patterns, with Spark-based processing aligned to Databricks-style big-data workflows.",
+        "az": "Qəbul qanunauyğunluqlarını üzə çıxarmaq üçün ~55 min ICLR tədqiqat təqdimatının PySpark ilə paylanmış təhlili; Databricks üslublu böyük data iş axınlarına uyğun Spark emalı."
+      },
+      "tools": [
+        "PySpark",
+        "Databricks",
+        "Python"
+      ],
+      "techniques": {
+        "en": "Distributed processing, big-data analytics",
+        "az": "Paylanmış emal, böyük data analitikası"
+      },
+      "category": "Big Data",
+      "github": "https://github.com/KhalilAlak/iclr-submission-analysis-pyspark",
       "demo": "",
       "image": "",
-      "featured": false
+      "featured": true
     },
     {
-      "title": { "en": "University Python Portfolio (TUoS_Python)", "az": "Universitet Python Portfeli (TUoS_Python)" },
-      "desc": { "en": "Python programming work from MSc Data Science modules, showcasing data structures, algorithms, object-oriented programming, and API interactions.", "az": "Məlumat strukturlarını, alqoritmləri, obyektyönümlü proqramlaşdırmanı və API ilə işi nümayiş etdirən Data Science magistr modullarından Python işləri." },
-      "tools": ["Python", "pandas", "NumPy", "requests"],
-      "techniques": { "en": "OOP, API integration, data structures", "az": "OOP, API inteqrasiyası, data strukturları" },
-      "category": "Programming",
-      "github": "https://github.com/KhalilAlak/TUoS_Python",
+      "title": {
+        "en": "Airline Passenger Satisfaction Classification",
+        "az": "Aviaşirkət Sərnişin Məmnuniyyətinin Təsnifatı"
+      },
+      "desc": {
+        "en": "Benchmarked classification models in KNIME to predict passenger satisfaction and rank its operational drivers.",
+        "az": "Sərnişin məmnuniyyətini proqnozlaşdırmaq və onun əməliyyat amillərini sıralamaq üçün KNIME-da təsnifat modellərinin müqayisəsi."
+      },
+      "tools": [
+        "KNIME"
+      ],
+      "techniques": {
+        "en": "Classification, model benchmarking, feature importance",
+        "az": "Təsnifat, modellərin müqayisəsi, xüsusiyyət əhəmiyyəti"
+      },
+      "category": "Machine Learning",
+      "github": "https://github.com/KhalilAlak/airline-satisfaction-classification",
       "demo": "",
       "image": "",
-      "featured": false
+      "featured": true
     },
     {
-      "title": { "en": "IBM DS: Extracting & Visualizing Stock Data", "az": "IBM DS: Səhm Məlumatlarının Çıxarılması və Vizuallaşdırılması" },
-      "desc": { "en": "An IBM Data Science certification project focused on web scraping financial data, using yfinance, and plotting historical stock performance.", "az": "Maliyyə məlumatlarının vebdən toplanmasına, yfinance istifadəsinə və tarixi səhm performansının qrafikləşdirilməsinə yönəlmiş IBM Data Science layihəsi." },
-      "tools": ["Python", "BeautifulSoup", "yfinance", "plotly"],
-      "techniques": { "en": "Web scraping, financial analytics", "az": "Veb scraping, maliyyə analitikası" },
-      "category": "Programming",
-      "github": "https://github.com/KhalilAlak/IBM_DS_Extracting-and-Visualizing-Stock-Data",
-      "demo": "",
-      "image": "",
-      "featured": false
-    },
-    {
-      "title": { "en": "British Social Attitudes 2019 – R Analysis", "az": "Britaniya Sosial Baxışlar 2019 – R Təhlili" },
-      "desc": { "en": "End-to-end analysis of the 2019 British Social Attitudes Survey using R: data cleaning, factor handling, exploratory visualisation, and modelling around attitudes to poverty, welfare, and politics.", "az": "R ilə 2019 Britaniya Sosial Baxışlar Sorğusunun uçdan-uca təhlili: yoxsulluq, rifah və siyasətə münasibət ətrafında data təmizləmə, faktorlarla iş, vizuallaşdırma və modelləşdirmə." },
-      "tools": ["R", "tidyverse", "ggplot2"],
-      "techniques": { "en": "Data cleaning, EDA, visualisation, survey data", "az": "Data təmizləmə, EDA, vizuallaşdırma, sorğu dataları" },
+      "title": {
+        "en": "British Social Attitudes 2019 Analysis",
+        "az": "Britaniya Sosial Baxışlar 2019 Təhlili"
+      },
+      "desc": {
+        "en": "End-to-end analysis of a large national survey in R: cleaning, EDA, statistical testing and visualisation around attitudes to poverty, welfare and politics.",
+        "az": "Böyük milli sorğunun R ilə uçdan-uca təhlili: yoxsulluq, rifah və siyasətə münasibət ətrafında təmizləmə, EDA, statistik testlər və vizuallaşdırma."
+      },
+      "tools": [
+        "R",
+        "tidyverse",
+        "ggplot2"
+      ],
+      "techniques": {
+        "en": "Data cleaning, EDA, statistical testing, survey data",
+        "az": "Data təmizləmə, EDA, statistik testlər, sorğu dataları"
+      },
       "category": "Statistics",
       "github": "https://github.com/KhalilAlak/British-Social-Attitudes-Analysis-2019",
       "demo": "",
@@ -145,10 +582,143 @@
       "featured": false
     },
     {
-      "title": { "en": "SQL Practice – Data Querying & Analysis", "az": "SQL Təcrübəsi – Sorğu və Təhlil" },
-      "desc": { "en": "SQL exercises focusing on querying, joins, aggregation, window functions, and analytics patterns for relational data.", "az": "Sorğu, joins, aqreqasiya, window funksiyaları və relational datalarla analitik nümunələrə yönəlmiş SQL tapşırıqları." },
-      "tools": ["SQL"],
-      "techniques": { "en": "Joins, aggregation, filtering, window functions", "az": "Joins, aqreqasiya, filtrləmə, window funksiyaları" },
+      "title": {
+        "en": "Air Quality Visualisation",
+        "az": "Hava Keyfiyyətinin Vizuallaşdırılması"
+      },
+      "desc": {
+        "en": "Comprehensive visual analysis of air pollution across major UK cities. Adheres to the ASSERT framework and the Grammar of Graphics to build robust data stories.",
+        "az": "Böyük Britaniyanın əsas şəhərlərində hava çirklənməsinin hərtərəfli vizual təhlili. Etibarlı məlumat hekayələri qurmaq üçün ASSERT çərçivəsinə və Qrafik Qrammatikasına riayət olunur."
+      },
+      "tools": [
+        "R",
+        "ggplot2",
+        "sf",
+        "leaflet"
+      ],
+      "techniques": {
+        "en": "Data storytelling, ASSERT framework, spatial mapping",
+        "az": "Data hekayəsi, ASSERT çərçivəsi, məkan xəritələri"
+      },
+      "category": "Visualisation",
+      "github": "https://github.com/KhalilAlak/IJC445-Air-Quality-Visualisation",
+      "demo": "",
+      "image": "",
+      "featured": false
+    },
+    {
+      "title": {
+        "en": "IBM DS: Applied Data Science Capstone",
+        "az": "IBM DS: Tətbiqi Data Elmi Capstone"
+      },
+      "desc": {
+        "en": "Capstone for the IBM Data Science Professional Certificate: EDA, interactive maps and classification models predicting SpaceX Falcon 9 first-stage landing success.",
+        "az": "IBM Data Science Professional Sertifikatı üçün son layihə: SpaceX Falcon 9 birinci mərhələsinin eniş uğurunu proqnozlaşdırmaq üçün EDA, interaktiv xəritələr və təsnifat modelləri."
+      },
+      "tools": [
+        "Python",
+        "scikit-learn",
+        "folium",
+        "Dash"
+      ],
+      "techniques": {
+        "en": "Predictive modelling, classification, spatial dashboards",
+        "az": "Proqnoz modelləri, təsnifat, məkan dashboardları"
+      },
+      "category": "Machine Learning",
+      "github": "https://github.com/KhalilAlak/IBM_DS_Final-Assignment",
+      "demo": "",
+      "image": "",
+      "featured": false
+    },
+    {
+      "title": {
+        "en": "Tableau Dashboards Portfolio",
+        "az": "Tableau Dashboard Portfeli"
+      },
+      "desc": {
+        "en": "A collection of interactive Tableau dashboards built to explore retail, finance, and socio-economic datasets.",
+        "az": "Pərakəndə satış, maliyyə və sosial-iqtisadi məlumat dəstlərini araşdırmaq üçün qurulmuş interaktiv Tableau dashboardları."
+      },
+      "tools": [
+        "Tableau"
+      ],
+      "techniques": {
+        "en": "Interactive visualisation, data storytelling",
+        "az": "İnteraktiv vizuallaşdırma, data hekayəsi"
+      },
+      "category": "Visualisation",
+      "github": "https://github.com/KhalilAlak/Tableau",
+      "demo": "",
+      "image": "",
+      "featured": false
+    },
+    {
+      "title": {
+        "en": "University Python Portfolio (TUoS_Python)",
+        "az": "Universitet Python Portfeli (TUoS_Python)"
+      },
+      "desc": {
+        "en": "Python programming work from MSc Data Science modules, showcasing data structures, algorithms, object-oriented programming, and API interactions.",
+        "az": "Məlumat strukturlarını, alqoritmləri, obyektyönümlü proqramlaşdırmanı və API ilə işi nümayiş etdirən Data Science magistr modullarından Python işləri."
+      },
+      "tools": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "requests"
+      ],
+      "techniques": {
+        "en": "OOP, API integration, data structures",
+        "az": "OOP, API inteqrasiyası, data strukturları"
+      },
+      "category": "Programming",
+      "github": "https://github.com/KhalilAlak/TUoS_Python",
+      "demo": "",
+      "image": "",
+      "featured": false
+    },
+    {
+      "title": {
+        "en": "IBM DS: Extracting & Visualizing Stock Data",
+        "az": "IBM DS: Səhm Məlumatlarının Çıxarılması və Vizuallaşdırılması"
+      },
+      "desc": {
+        "en": "An IBM Data Science certification project focused on web scraping financial data, using yfinance, and plotting historical stock performance.",
+        "az": "Maliyyə məlumatlarının vebdən toplanmasına, yfinance istifadəsinə və tarixi səhm performansının qrafikləşdirilməsinə yönəlmiş IBM Data Science layihəsi."
+      },
+      "tools": [
+        "Python",
+        "BeautifulSoup",
+        "yfinance",
+        "plotly"
+      ],
+      "techniques": {
+        "en": "Web scraping, financial analytics",
+        "az": "Veb scraping, maliyyə analitikası"
+      },
+      "category": "Programming",
+      "github": "https://github.com/KhalilAlak/IBM_DS_Extracting-and-Visualizing-Stock-Data",
+      "demo": "",
+      "image": "",
+      "featured": false
+    },
+    {
+      "title": {
+        "en": "SQL Practice – Data Querying & Analysis",
+        "az": "SQL Təcrübəsi – Sorğu və Təhlil"
+      },
+      "desc": {
+        "en": "SQL exercises focusing on querying, joins, aggregation, window functions, and analytics patterns for relational data.",
+        "az": "Sorğu, joins, aqreqasiya, window funksiyaları və relational datalarla analitik nümunələrə yönəlmiş SQL tapşırıqları."
+      },
+      "tools": [
+        "SQL"
+      ],
+      "techniques": {
+        "en": "Joins, aggregation, filtering, window functions",
+        "az": "Joins, aqreqasiya, filtrləmə, window funksiyaları"
+      },
       "category": "Programming",
       "github": "https://github.com/KhalilAlak/DSA_SQL",
       "demo": "",
@@ -156,10 +726,22 @@
       "featured": false
     },
     {
-      "title": { "en": "Dashboards in Excel & Power BI", "az": "Excel və Power BI Dashboardları" },
-      "desc": { "en": "Interactive dashboards for tracking KPIs and trends, designed for clear storytelling, drill-down exploration, and stakeholder-friendly visuals.", "az": "KPI və trendləri izləmək üçün interaktiv dashboardlar: aydın hekayə, detallı araşdırma və istifadəçi dostu vizual dizayn." },
-      "tools": ["Excel", "Power BI"],
-      "techniques": { "en": "KPI design, dashboard layout, visual storytelling", "az": "KPI dizaynı, dashboard tərtibatı, vizual hekayə" },
+      "title": {
+        "en": "Dashboards in Excel & Power BI",
+        "az": "Excel və Power BI Dashboardları"
+      },
+      "desc": {
+        "en": "Interactive dashboards for tracking KPIs and trends, designed for clear storytelling, drill-down exploration, and stakeholder-friendly visuals.",
+        "az": "KPI və trendləri izləmək üçün interaktiv dashboardlar: aydın hekayə, detallı araşdırma və istifadəçi dostu vizual dizayn."
+      },
+      "tools": [
+        "Excel",
+        "Power BI"
+      ],
+      "techniques": {
+        "en": "KPI design, dashboard layout, visual storytelling",
+        "az": "KPI dizaynı, dashboard tərtibatı, vizual hekayə"
+      },
       "category": "Visualisation",
       "github": "https://github.com/KhalilAlak/Dashboards",
       "demo": "",
@@ -167,11 +749,108 @@
       "featured": false
     }
   ],
-  "certificates": [],
-  "awards": [],
+  "certificates": [
+    {
+      "name": {
+        "en": "Mathematics for Machine Learning Specialisation",
+        "az": "Mathematics for Machine Learning ixtisaslaşması"
+      },
+      "issuer": {
+        "en": "Imperial College London · Coursera",
+        "az": "Imperial College London · Coursera"
+      },
+      "date": "2025",
+      "url": "",
+      "credentialId": "",
+      "image": ""
+    },
+    {
+      "name": {
+        "en": "IBM Data Science",
+        "az": "IBM Data Science"
+      },
+      "issuer": {
+        "en": "IBM · Coursera",
+        "az": "IBM · Coursera"
+      },
+      "date": "2025",
+      "url": "",
+      "credentialId": "",
+      "image": ""
+    },
+    {
+      "name": {
+        "en": "SQL, Excel & Power BI",
+        "az": "SQL, Excel və Power BI"
+      },
+      "issuer": {
+        "en": "Data Science Academy, Baku",
+        "az": "Data Science Academy, Bakı"
+      },
+      "date": "",
+      "url": "",
+      "credentialId": "",
+      "image": ""
+    }
+  ],
+  "awards": [
+    {
+      "title": {
+        "en": "First Prize & People's Choice Award",
+        "az": "Birinci yer və Tamaşaçı Mükafatı"
+      },
+      "org": {
+        "en": "Sheffield Data & Design Hackathon 2026 · University of Sheffield",
+        "az": "Sheffield Data & Design Hackathon 2026 · Sheffild Universiteti"
+      },
+      "date": "2026",
+      "desc": {
+        "en": "Won with LibrAI, an AI video-intelligence platform projected to save £14,500+; selected by the University Library for production.",
+        "az": "£14,500+ qənaət proqnozlaşdırılan AI video-intellekt platforması LibrAI ilə qalib gəldik; Universitet Kitabxanası tərəfindən istehsal üçün seçildi."
+      }
+    },
+    {
+      "title": {
+        "en": "MSc Data Science with Distinction",
+        "az": "MSc Data Science — Fərqlənmə ilə"
+      },
+      "org": {
+        "en": "University of Sheffield",
+        "az": "Sheffild Universiteti"
+      },
+      "date": "2026",
+      "desc": {
+        "en": "Overall mark: 75.",
+        "az": "Ümumi bal: 75."
+      }
+    },
+    {
+      "title": {
+        "en": "Ranked 1st in cohort",
+        "az": "Qrupda 1-ci yer"
+      },
+      "org": {
+        "en": "BSc Industrial Engineering · UNEC",
+        "az": "BSc Sənaye Mühəndisliyi · UNEC"
+      },
+      "date": "2025",
+      "desc": {
+        "en": "GPA 3.5/4.0.",
+        "az": "ÜOMG 3.5/4.0."
+      }
+    }
+  ],
   "posts": [],
   "settings": {
     "accent": "#c8f560",
-    "showSections": { "about": true, "journey": true, "projects": true, "certificates": true, "awards": true, "blog": true, "contact": true }
+    "showSections": {
+      "about": true,
+      "journey": true,
+      "projects": true,
+      "certificates": true,
+      "awards": true,
+      "blog": true,
+      "contact": true
+    }
   }
 }

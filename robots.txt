@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 
-Sitemap: https://khalilalakbarzade.com/sitemap.xml
+Sitemap: https://khalilalak.github.io/sitemap.xml

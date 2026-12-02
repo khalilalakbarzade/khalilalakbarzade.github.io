@@ -13,7 +13,7 @@
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const h = (html) => { const t = document.createElement("template"); t.innerHTML = html.trim(); return t.content.firstElementChild; };
 
-  const DEFAULT_REPO = { owner: "KhalilAlak", repo: "khalilalakbarzade.github.io", branch: "main" };
+  const DEFAULT_REPO = { owner: "KhalilAlak", repo: "KhalilAlak.github.io", branch: "main" };
   const CONTENT_PATH = "data/content.json";
   const UPLOAD_DIR = "assets/uploads";
 
@@ -101,7 +101,7 @@
       blocks: [{ path: "experience", list: { title: x => tt(x.role) || "Yeni vəzifə", sub: x => `${tt(x.org)} · ${mon(x.start)} – ${mon(x.end)}`, addTop: true,
         item: () => ({ role: L(), org: L(), location: L(), start: today().slice(0, 7), end: "", bullets: LL(), tags: [] }),
         fields: [["role", "i18n", "Vəzifə"], ["org", "i18n", "Şirkət / təşkilat"], ["location", "i18n", "Məkan"],
-          ["_dates", "dates", "Tarixlər"], ["bullets", "i18nLines", "Nə etdin? (hər sətirdə bir bənd)"], ["tags", "tags", "Teqlər / alətlər", "Vergüllə ayır: SQL, Tableau"]] } }],
+          ["_dates", "dates", "Tarixlər"], ["bullets", "i18nLines", "Nə etdin? (hər sətirdə bir bənd)"], ["tags", "tags", "Teqlər / alətlər", "Vergüllə ayır: SQL, Tableau"], ["volunteer", "bool", "Könüllü fəaliyyət (iş təcrübəsi illərinə daxil edilmir)"]] } }],
     },
     {
       id: "education", label: "Təhsil", icon: IC.cap, desc: "Timeline-da boz zolaqlar kimi görünür.", count: "education",
@@ -215,7 +215,7 @@
       btn.disabled = false; btn.innerHTML = `${IC.send}<span class="lbl-long">Dərc et</span>`;
     }
   }
-  const siteHost = () => (S.repo.repo.endsWith(".github.io") ? "khalilalakbarzade.com" : `${S.repo.owner.toLowerCase()}.github.io/${S.repo.repo}`);
+  const siteHost = () => (S.repo.repo.toLowerCase() === S.repo.owner.toLowerCase() + ".github.io" ? S.repo.repo.toLowerCase() : `${S.repo.owner.toLowerCase()}.github.io/${S.repo.repo}`);
   function summaryOfChanges() {
     if (!S.saved) return "content";
     const old = JSON.parse(S.saved), ch = [];
