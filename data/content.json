@@ -29,13 +29,13 @@
       "en": "Baku, Azerbaijan",
       "az": "Bakı, Azərbaycan"
     },
-    "email": "alakbarzadekhalil@gmail.com",
+    "email": "khalilalakbarzada@gmail.com",
     "photo": "/assets/profile.jpg",
     "cv": "/Khalil_Alakbarzade_CV.pdf",
     "socials": [
       {
         "label": "GitHub",
-        "url": "https://github.com/KhalilAlak"
+        "url": "https://github.com/KhalilAlakbarzade"
       },
       {
         "label": "LinkedIn",
@@ -456,7 +456,7 @@
         "az": "ASR, LLM xülasələmə, entity çıxarışı, tam mətnli axtarış"
       },
       "category": "NLP / AI",
-      "github": "https://github.com/KhalilAlak/LibrAI",
+      "github": "https://github.com/KhalilAlakbarzade/LibrAI",
       "demo": "",
       "image": "",
       "featured": true
@@ -481,7 +481,7 @@
         "az": "API data toplanması, gecikmə və mövsümi xüsusiyyətlər, proqnozlaşdırma"
       },
       "category": "Machine Learning",
-      "github": "https://github.com/KhalilAlak/IJC437-Air-Quality",
+      "github": "https://github.com/KhalilAlakbarzade/IJC437-Air-Quality",
       "demo": "",
       "image": "",
       "featured": true
@@ -506,7 +506,7 @@
         "az": "Tövsiyə sistemləri, multi-label təsnifat, reytinq metrikaları"
       },
       "category": "Machine Learning",
-      "github": "https://github.com/KhalilAlak/Santander-Bank-Next-Best-Product-Prediction",
+      "github": "https://github.com/KhalilAlakbarzade/Santander-Bank-Next-Best-Product-Prediction",
       "demo": "",
       "image": "",
       "featured": true
@@ -530,7 +530,7 @@
         "az": "Paylanmış emal, böyük data analitikası"
       },
       "category": "Big Data",
-      "github": "https://github.com/KhalilAlak/iclr-submission-analysis-pyspark",
+      "github": "https://github.com/KhalilAlakbarzade/iclr-submission-analysis-pyspark",
       "demo": "",
       "image": "",
       "featured": true
@@ -552,7 +552,7 @@
         "az": "Təsnifat, modellərin müqayisəsi, xüsusiyyət əhəmiyyəti"
       },
       "category": "Machine Learning",
-      "github": "https://github.com/KhalilAlak/airline-satisfaction-classification",
+      "github": "https://github.com/KhalilAlakbarzade/airline-satisfaction-classification",
       "demo": "",
       "image": "",
       "featured": true
@@ -576,7 +576,7 @@
         "az": "Data təmizləmə, EDA, statistik testlər, sorğu dataları"
       },
       "category": "Statistics",
-      "github": "https://github.com/KhalilAlak/British-Social-Attitudes-Analysis-2019",
+      "github": "https://github.com/KhalilAlakbarzade/British-Social-Attitudes-Analysis-2019",
       "demo": "",
       "image": "",
       "featured": false
@@ -601,7 +601,7 @@
         "az": "Data hekayəsi, ASSERT çərçivəsi, məkan xəritələri"
       },
       "category": "Visualisation",
-      "github": "https://github.com/KhalilAlak/IJC445-Air-Quality-Visualisation",
+      "github": "https://github.com/KhalilAlakbarzade/IJC445-Air-Quality-Visualisation",
       "demo": "",
       "image": "",
       "featured": false
@@ -626,7 +626,7 @@
         "az": "Proqnoz modelləri, təsnifat, məkan dashboardları"
       },
       "category": "Machine Learning",
-      "github": "https://github.com/KhalilAlak/IBM_DS_Final-Assignment",
+      "github": "https://github.com/KhalilAlakbarzade/IBM_DS_Final-Assignment",
       "demo": "",
       "image": "",
       "featured": false
@@ -648,7 +648,7 @@
         "az": "İnteraktiv vizuallaşdırma, data hekayəsi"
       },
       "category": "Visualisation",
-      "github": "https://github.com/KhalilAlak/Tableau",
+      "github": "https://github.com/KhalilAlakbarzade/Tableau",
       "demo": "",
       "image": "",
       "featured": false
@@ -673,7 +673,7 @@
         "az": "OOP, API inteqrasiyası, data strukturları"
       },
       "category": "Programming",
-      "github": "https://github.com/KhalilAlak/TUoS_Python",
+      "github": "https://github.com/KhalilAlakbarzade/TUoS_Python",
       "demo": "",
       "image": "",
       "featured": false
@@ -698,7 +698,7 @@
         "az": "Veb scraping, maliyyə analitikası"
       },
       "category": "Programming",
-      "github": "https://github.com/KhalilAlak/IBM_DS_Extracting-and-Visualizing-Stock-Data",
+      "github": "https://github.com/KhalilAlakbarzade/IBM_DS_Extracting-and-Visualizing-Stock-Data",
       "demo": "",
       "image": "",
       "featured": false
@@ -720,7 +720,7 @@
         "az": "Joins, aqreqasiya, filtrləmə, window funksiyaları"
       },
       "category": "Programming",
-      "github": "https://github.com/KhalilAlak/DSA_SQL",
+      "github": "https://github.com/KhalilAlakbarzade/DSA_SQL",
       "demo": "",
       "image": "",
       "featured": false
@@ -743,7 +743,7 @@
         "az": "KPI dizaynı, dashboard tərtibatı, vizual hekayə"
       },
       "category": "Visualisation",
-      "github": "https://github.com/KhalilAlak/Dashboards",
+      "github": "https://github.com/KhalilAlakbarzade/Dashboards",
       "demo": "",
       "image": "",
       "featured": false

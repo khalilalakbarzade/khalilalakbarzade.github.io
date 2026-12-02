@@ -13,7 +13,7 @@
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const h = (html) => { const t = document.createElement("template"); t.innerHTML = html.trim(); return t.content.firstElementChild; };
 
-  const DEFAULT_REPO = { owner: "khalilalakbarzade", repo: "khalilalakbarzade.github.io", branch: "main" };
+  const DEFAULT_REPO = { owner: "KhalilAlakbarzade", repo: "khalilalakbarzade.github.io", branch: "main" };
   const CONTENT_PATH = "data/content.json";
   const UPLOAD_DIR = "assets/uploads";
 
@@ -295,7 +295,7 @@
     switch (type) {
       case "text": case "url": case "slug":
         wrap.appendChild(input(val, `type="${type === "url" ? "url" : "text"}" ${type === "url" ? 'placeholder="https://…"' : ""} ${type === "slug" ? 'placeholder="meselen-yazinin-adi"' : ""}`, v => set(type === "slug" ? v.trim() : v)));
-        if (type === "slug") wrap.appendChild(h(`<div class="hint mono">/blog/post/?s=${esc(val || "…")}</div>`));
+        if (type === "slug") wrap.appendChild(h(`<div class="hint mono">/blog/${esc(val || "…")}/</div>`));
         break;
       case "i18n": wrap.appendChild(pair((cur, l, c) => input(cur[l], 'type="text"', v => { cur[l] = v; c(); }))); break;
       case "i18nArea": wrap.appendChild(pair((cur, l, c) => area(cur[l], opt.rows || 4, v => { cur[l] = v; c(); }))); break;

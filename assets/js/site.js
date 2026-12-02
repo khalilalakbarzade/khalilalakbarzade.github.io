@@ -188,7 +188,7 @@
   }
   function postItem(p) {
     return `
-      <a class="post-item reveal" href="/blog/post/?s=${encodeURIComponent(p.slug)}">
+      <a class="post-item reveal" href="${PREVIEW ? `/blog/post/?s=${encodeURIComponent(p.slug)}` : `/blog/${encodeURIComponent(p.slug)}/`}">
         <span class="date">${esc(fmtDate(p.date))}</span>
         <div><h3>${esc(t(p.title))}</h3>${t(p.summary) ? `<p>${esc(t(p.summary))}</p>` : ""}</div>
         <span class="arrow">${I.arrow.replace("<svg", '<svg width="20" height="20"')}</span>
@@ -534,7 +534,7 @@
       </div></section>`;
   }
   function renderPost() {
-    const slug = new URLSearchParams(location.search).get("s");
+    const slug = document.body.dataset.slug || new URLSearchParams(location.search).get("s");
     const p = publishedPosts().find(x => x.slug === slug);
     if (!p) { $("#app").innerHTML = `<div class="loading">${u("notFound")} <a class="link-arrow" href="/blog/">${u("back")}</a></div>`; return; }
     const body = t(p.body);
