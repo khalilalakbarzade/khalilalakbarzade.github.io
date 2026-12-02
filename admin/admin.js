@@ -13,7 +13,7 @@
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const h = (html) => { const t = document.createElement("template"); t.innerHTML = html.trim(); return t.content.firstElementChild; };
 
-  const DEFAULT_REPO = { owner: "KhalilAlak", repo: "KhalilAlak.github.io", branch: "main" };
+  const DEFAULT_REPO = { owner: "khalilalakbarzade", repo: "khalilalakbarzade.github.io", branch: "main" };
   const CONTENT_PATH = "data/content.json";
   const UPLOAD_DIR = "assets/uploads";
 
